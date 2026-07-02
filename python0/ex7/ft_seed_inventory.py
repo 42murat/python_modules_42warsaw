@@ -1,4 +1,4 @@
-def seed_inventory(seed_type, quantity, unit):
+def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
     seed_name = seed_type.capitalize()
 
     if unit == "packets":

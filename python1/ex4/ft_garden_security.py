@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 
+
 class Plant:
-    def __init__(self, name, height, age):
+    def __init__(self, name: str, height: float, age: int) -> None:
         self._name = name
         self._height = 0.0
         self._age = 0
@@ -9,7 +10,7 @@ class Plant:
         self.set_height(height)
         self.set_age(age)
 
-    def set_height(self, height):
+    def set_height(self, height: float) -> bool:
         if height < 0:
             print(f"{self._name}: Error, height can't be negative")
             return False
@@ -17,7 +18,7 @@ class Plant:
         self._height = height
         return True
 
-    def set_age(self, age):
+    def set_age(self, age: int) -> bool:
         if age < 0:
             print(f"{self._name}: Error, age can't be negative")
             return False
@@ -25,13 +26,13 @@ class Plant:
         self._age = age
         return True
 
-    def get_height(self):
+    def get_height(self) -> float:
         return self._height
 
-    def get_age(self):
+    def get_age(self) -> int:
         return self._age
 
-    def show(self, message):
+    def show(self, message: str) -> None:
         print(
             f"{message}: {self._name}: "
             f"{self._height:.1f}cm, {self._age} days old"
